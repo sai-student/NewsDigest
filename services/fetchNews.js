@@ -11,8 +11,8 @@ async function fetchNews() {
     // SOURCE 1 — NEWSAPI
 
     const news = await axios.get(
-        "https://newsapi.org/v2/top-headlines?country=us&apiKey=fa4807e07a134cccb4e01edb9e7ca580"
-    );
+    `https://newsapi.org/v2/top-headlines?country=us&apiKey=${process.env.NEWS_API_KEY}`
+);
 
     const apiArticles =
         news.data.articles.map(article => ({
