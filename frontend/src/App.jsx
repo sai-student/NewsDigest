@@ -1,3 +1,5 @@
+//Frontend main component
+
 import { useEffect, useState }
 from "react";
 
